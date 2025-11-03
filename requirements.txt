@@ -1,0 +1,4 @@
+pillow
+Django
+django-cors-headers
+djangorestframework
